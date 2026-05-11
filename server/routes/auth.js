@@ -83,7 +83,7 @@ router.post(
       res.cookie("token", token, {
         httpOnly: true,
        secure: true,
-        sameSite: "lax"
+        sameSite: "none"
       });
 
       res.json({
@@ -153,7 +153,7 @@ router.post("/login", async (req, res) => {
     res.cookie("token", token, {
       httpOnly: true,
       secure: true,
-      sameSite: "lax"
+      sameSite: "none"
     });
 
     res.json({
