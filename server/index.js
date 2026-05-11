@@ -13,7 +13,10 @@ const app = express();
 app.use(helmet());
 
 app.use(cors({
-  origin: "*",
+  origin: [
+    "https://cyberinfuse.com",
+    "https://www.cyberinfuse.com"
+  ],
   credentials: true
 }));
 
